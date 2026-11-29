@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Organic</title>
+<meta name="description" content="How the Organic app collects, uses, shares and deletes your data.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">Organic<span> Encounter</span></div>
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms</a>
+      <a href="child-safety.html">Child Safety</a>
+      <a href="delete-account.html">Delete account</a>
+    </nav>
+  </header>
+
+  <h1>Privacy Policy</h1>
+  <p class="muted">Applies to the Organic mobile app (Android package <code>com.organicencounter</code>). Last updated 29 November 2026.</p>
+
+  <p>Organic helps you meet people who are physically near you, right now, in public. That only works if the app knows roughly where you are while you have it open. This page says exactly what we collect, why, who else sees it, and how to make us delete it.</p>
+
+  <p>The operator of Organic is an individual developer based in the Philippines ("we", "us"). Contact: <a href="mailto:replymailbox98@gmail.com">replymailbox98@gmail.com</a>.</p>
+
+  <h2>1. What we collect</h2>
+  <table>
+    <tr><th>Data</th><th>Why</th><th>Required?</th></tr>
+    <tr><td>Mobile number, or email address and password</td><td>To create and sign in to your account</td><td>Yes, one of them</td></tr>
+    <tr><td>Nickname</td><td>Shown on your map pin. Real names are not asked for or wanted</td><td>Yes</td></tr>
+    <tr><td>Date of birth</td><td>To enforce the 18+ age limit. Never shown to other users</td><td>Yes</td></tr>
+    <tr><td>Gender, and whether you are open to friends, dating or both</td><td>Shown on your pin; decides who may approach you</td><td>Yes</td></tr>
+    <tr><td>Map status, for example "Looking for New Friends" or "Depressed / A small talk would do"</td><td>Shown on your pin so nearby people know how to approach you. You choose it and can change or clear it at any time</td><td>No</td></tr>
+    <tr><td>Precise location while the app is open</td><td>To show you people nearby and to show your pin to them</td><td>Yes, while using the map</td></tr>
+    <tr><td>A single camera frame during the live face check</td><td>To confirm a real person is holding the phone</td><td>Only if you use the face check</td></tr>
+    <tr><td>Pokes, waves, meet-ups and the phone-to-phone tether</td><td>To run the encounter and award experience points</td><td>Yes, when you use them</td></tr>
+    <tr><td>Reports and blocks you make</td><td>To keep people safe and to act on abuse</td><td>Yes, when you use them</td></tr>
+    <tr><td>SOS events</td><td>A safety record of emergency alerts</td><td>Yes, when you use SOS</td></tr>
+  </table>
+
+  <h3>What we do not collect</h3>
+  <ul>
+    <li><strong>No messages.</strong> Organic has no chat. There is nothing to read, store or hand over.</li>
+    <li><strong>No profile photos and no uploads.</strong> Avatars are drawn figures. Quest photos are analysed on your phone and deleted; they never leave the device.</li>
+    <li><strong>No contact list.</strong> The app does not read your contacts.</li>
+    <li><strong>No advertising ID, no ad networks, no analytics or tracking SDKs.</strong> There is no advertising in Organic and nothing follows you across other apps.</li>
+    <li><strong>No movement history.</strong> We store your current position only, not a trail.</li>
+  </ul>
+
+  <h2>2. How precise your location is, and how long it lives</h2>
+  <p>While Organic is open and you are not invisible, the app publishes your position rounded to about 11 metres. That record expires after <strong>2 minutes</strong> and is deleted the moment you minimise the app, switch on Socks of Invisibility, or use the panic gesture. We never collect location in the background: the app asks only for "while using the app" permission, and background location is blocked in the build.</p>
+  <p><strong>Safe Zones</strong> (for example your home or workplace) are stored on your phone only. They never reach our servers. Inside a Safe Zone, your published position snaps to a wider 500 m area instead of your real position.</p>
+  <p>When you send an SOS or share a meet-up beacon, the location in that message goes to whoever you choose in your phone's share sheet. That is your phone's own sharing, outside our control once sent.</p>
+
+  <h2>3. The face check</h2>
+  <p>If you use the live face check, one camera frame is sent to our server, which passes it to Amazon Rekognition (Amazon Web Services, Singapore region) to confirm a live human face. <strong>The image is not stored</strong> by us or kept after the check. We keep only the result (passed or failed), the time, and a random identifier. Blink and head-turn detection runs entirely on your phone.</p>
+
+  <h2>4. Who else sees your data</h2>
+  <h3>Other users</h3>
+  <p>Nearby users can see your nickname, gender, level, intent, chosen status, verification badges and your approximate position, while you are visible on the map. Nothing else about you is shown — not your birthday, not your number, not your email.</p>
+  <h3>Service providers</h3>
+  <p>We do not sell your data and we do not share it for advertising. These companies process data strictly on our instructions so the app can work:</p>
+  <ul>
+    <li><strong>Supabase</strong> — database, accounts and server functions.</li>
+    <li><strong>Google Firebase and Google Cloud</strong> — live presence, encounters and server functions.</li>
+    <li><strong>Semaphore</strong> (Philippines) — sends your one-time sign-in code by SMS.</li>
+    <li><strong>Amazon Web Services</strong> — the face check described above.</li>
+    <li><strong>CARTO</strong> — map tiles. Loading a map sends your device's IP address and the map area to them.</li>
+  </ul>
+  <h3>Law and safety</h3>
+  <p>We will disclose data when the law requires it, and to protect someone from serious harm — including reports of child sexual abuse or exploitation, which we may pass to law enforcement and to the relevant child-protection authorities.</p>
+
+  <h2>5. Security</h2>
+  <p>Everything travels over HTTPS. On your phone, your session and profile are kept in encrypted storage, with the key held in the device keystore. Your backup PIN is stored as a salted hash, never as the PIN itself. Access on the server is restricted per account by row-level security rules.</p>
+
+  <h2>6. How long we keep things</h2>
+  <ul>
+    <li><strong>Live position:</strong> 2 minutes, then deleted automatically.</li>
+    <li><strong>Profile and account data:</strong> until you delete your account.</li>
+    <li><strong>Encounter and tether records:</strong> until you delete your account.</li>
+    <li><strong>Safety reports and SOS records:</strong> kept after deletion, with your account identifier removed and replaced by a one-way tag. We need them to protect other people and to show that we acted on abuse.</li>
+    <li><strong>Payment records,</strong> if any ever apply to your account: kept as required for accounting, with the same identifier removal.</li>
+  </ul>
+
+  <h2>7. Deleting your account</h2>
+  <p>In the app: <strong>Safety Center → Delete my account</strong>. That deletes your profile, position, encounters, referrals and block list, and signs you out everywhere.</p>
+  <p>Without the app: use the <a href="delete-account.html">account deletion request page</a>.</p>
+  <p>What survives is listed in section 6, and it no longer points at you.</p>
+
+  <h2>8. Your rights</h2>
+  <p>Under the Philippine Data Privacy Act of 2012 (RA 10173) you may ask us to show you the personal data we hold about you, correct it, delete it, or object to how we use it. Write to <a href="mailto:replymailbox98@gmail.com">replymailbox98@gmail.com</a> and we will answer within 15 working days. If you are not satisfied, you may complain to the National Privacy Commission (privacy.gov.ph).</p>
+
+  <h2>9. Children</h2>
+  <p>Organic is for adults aged 18 and over. We ask for your date of birth at sign-up and refuse anyone under 18, the Google Play listing is restricted to adults, and we block users Google identifies as minors. We do not knowingly collect data from children. If you believe a minor is using Organic, tell us at once at <a href="mailto:replymailbox98@gmail.com">replymailbox98@gmail.com</a> or report the account in the app, and we will remove it. See our <a href="child-safety.html">Child Safety Standards</a>.</p>
+
+  <h2>10. Where your data is processed</h2>
+  <p>Our providers run servers outside the Philippines, including in Singapore and the United States. When your data is transferred there, it stays subject to this policy and to the contracts we have with those providers.</p>
+
+  <h2>11. Changes</h2>
+  <p>If we change this policy in a way that matters, we will update the date at the top and tell you in the app before the change takes effect.</p>
+
+  <footer>
+    <p class="muted">Organic Encounter · <a href="mailto:replymailbox98@gmail.com">replymailbox98@gmail.com</a> · Last updated 29 November 2026</p>
+  </footer>
+</div>
+</body>
+</html>
